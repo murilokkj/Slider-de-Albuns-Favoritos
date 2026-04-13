@@ -1,0 +1,166 @@
+:root {
+    --card-color: #f8f8f898;
+    --background-color: white;
+    --text-color: #121212;
+    --accent-color: #5E943B;
+    --default-font: Helvetica, Arial, sans-serif;
+}
+
+
+.circles {
+    --accent-color: #3b6294;
+    transition: 0.5s ease-in-out;
+}
+
+.mmatbs {
+    --card-color: #654321de;
+    --background-color: #492a15;
+    --text-color: #faf3e2;
+    --accent-color: #684f3d;
+    transition: 0.5s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-color);
+    font-family: var(--default-font);
+    color: var(--text-color);
+    transition: 0.5s;
+
+}
+
+/* conteudo dos sliders */
+
+.content-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60vw;
+    height: 80vh;
+    padding: 30px;
+    border-radius: 16px;
+    background-color: var(--card-color);
+    gap: 32px;
+    box-shadow:  0 0 5px rgba(0, 0, 0, 0.2);
+
+    transition: 1s;
+}
+
+.content-container img {
+    height: 70vh;
+    width: auto;
+    border-radius: 16px;
+    box-shadow:  0 0 5px rgba(0, 0, 0, 0.2);
+    transition: 1s;
+}
+
+.content-text-div {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    transition: 1s;
+}
+
+
+.content-title {
+    margin: 0;
+    font-size: 64px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.content-subtitle {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin: 0;
+}
+
+.content-text-titles {
+    margin-bottom: 32px;
+}
+
+.content-paragraph {
+    font-weight: 500;
+    text-align: justify;
+}
+
+button {
+    transition: 0.3s ease-in;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--card-color);
+    box-shadow:  0 0 5px rgba(0, 0, 0, 0.2);
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--text-color)
+}
+
+button:hover {
+    transition: 0.3s;
+    background-color: var(--accent-color);
+    color: white;
+    transform: scale(1.2);
+}
+
+.mmatbs button:hover {
+    background-color: #ffd779;
+    color: #121212;
+}
+
+/* sliders */
+
+.slider-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 64px;
+}
+
+.slider-content {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.slider {
+    display: none;
+}
+
+.on {
+    display: flex;
+}
+
+.links {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 64px;
+}
+
+.links i {
+    font-size: 48px;
+    color: var(--text-color);
+    transition: 0.3s;
+}
+
+.links i:hover {
+    transform: scale(1.2);
+    text-shadow: 0 0 3px var(--accent-color);
+    color: var(--accent-color);
+}
+
+.mmatbs .links i:hover {
+    color: #ffd779;
+}
